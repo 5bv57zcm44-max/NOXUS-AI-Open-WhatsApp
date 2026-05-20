@@ -38,7 +38,7 @@
     "@aws-sdk/client-s3": "^3.1045.0",
     "@bull-board/api": "^6.19.0",
     "@bull-board/express": "^6.19.0",
-    "@bull-board/nestjs": "^6.19.0",
+    "@bull-board/nestjs": "^7.1.5",
     "@google/genai": "^2.4.0",
     "@nestjs-modules/ioredis": "^2.0.2",
     "@nestjs/bullmq": "^11.0.4",
