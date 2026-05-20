@@ -157,32 +157,17 @@ A modern React 19 + Vite + TanStack Query dashboard with full English/Arabic + R
 
 ### Screenshots
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/sessions.png" alt="Sessions" width="100%"/>
-      <br/>
-      <sub><b>Sessions</b> — connect WhatsApp accounts and track status</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/ai-manager.png" alt="AI Manager" width="100%"/>
-      <br/>
-      <sub><b>AI Manager</b> — Gemini settings + Reply Data with <code>/</code> picker</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/ai-interactions.png" alt="AI Interactions Log" width="100%"/>
-      <br/>
-      <sub><b>AI Interactions Log</b> — every question, decision and reason</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/ai-interaction-rtl.png" alt="AI replying in Arabic" width="100%"/>
-      <br/>
-      <sub><b>Bilingual reply</b> — AI mirrors the customer's language (Arabic / RTL)</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/ai-manager.png" alt="AI Manager" width="100%"/>
+  <br/>
+  <sub><b>AI Manager</b> — Gemini settings + Reply Data with the <code>/</code> picker for live API slash commands</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/ai-interactions.png" alt="AI Interactions Log" width="100%"/>
+  <br/>
+  <sub><b>AI Interactions Log</b> — every question, decision and reason. The assistant mirrors the customer's language automatically (Arabic / RTL shown).</sub>
+</p>
 
 ---
 
